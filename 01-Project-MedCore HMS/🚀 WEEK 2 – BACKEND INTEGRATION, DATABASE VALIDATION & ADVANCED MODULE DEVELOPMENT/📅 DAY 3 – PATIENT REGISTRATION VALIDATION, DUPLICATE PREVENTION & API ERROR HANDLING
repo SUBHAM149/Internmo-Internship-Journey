@@ -1,0 +1,120 @@
+# 📅 DAY 3 – PATIENT REGISTRATION VALIDATION, DUPLICATE PREVENTION & API ERROR HANDLING
+
+## 🏥 Project: MedCore HMS – Hospital Management System
+
+**Week:** 2  
+**Day:** 3 (Overall Project Day 10)  
+**Status:** Development Progress Report
+
+---
+
+## 🎯 Day 3 Objectives
+
+The main objective of Day 3 was to improve patient registration reliability, investigate duplicate patient records, validate user-patient relationships, and strengthen backend and frontend validation.
+
+## ✅ Work Completed
+
+### 1. Patient Registration Validation
+- Reviewed the patient registration workflow.
+- Checked existing patient records before registration.
+- Tested patient registration with different user IDs.
+- Reviewed patient ID and user ID mapping.
+- Investigated registration validation scenarios.
+
+### 2. Duplicate Patient Prevention
+- Investigated duplicate patient registration scenarios.
+- Reviewed database constraints.
+- Checked existing patient records using SQL queries.
+- Reviewed duplicate user-patient mapping.
+- Analyzed backend validation requirements.
+
+### 3. Database Relationship Verification
+- Inspected the `patients` table.
+- Verified patient ID and user ID mapping.
+- Reviewed foreign key constraints.
+- Checked unique index configuration.
+- Investigated one-user-to-one-patient relationship enforcement.
+
+### 4. Backend Validation
+- Reviewed Patient Service implementation.
+- Checked repository query methods.
+- Reviewed patient registration business logic.
+- Investigated exception-handling requirements.
+- Reviewed API response consistency.
+
+### 5. Frontend Registration Improvements
+- Reviewed Patient Registration React component.
+- Checked form submission handling.
+- Reviewed existing patient validation.
+- Improved registration workflow handling.
+- Reviewed cancel and navigation functionality.
+
+### 6. API & Database Testing
+- Tested patient-related API operations.
+- Executed SQL queries for patient verification.
+- Checked API responses.
+- Reviewed database persistence.
+- Investigated registration edge cases.
+
+---
+
+## 🛠️ Technologies & Tools Used
+
+- Java 21
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- React.js
+- JavaScript
+- REST APIs
+- SQL
+- Postman
+- Git & GitHub
+
+---
+
+## 📊 Day 3 Progress Summary
+
+| Task | Status |
+|---|---|
+| Patient Registration Review | ✅ |
+| Duplicate Registration Investigation | ✅ |
+| User-Patient Mapping Verification | ✅ |
+| Database Constraint Review | ✅ |
+| Backend Validation Review | ✅ |
+| Frontend Registration Review | ✅ |
+| API Testing | ✅ |
+
+---
+
+## 🎓 Learning Outcomes
+
+- Improved understanding of database uniqueness constraints.
+- Practiced SQL-based data verification.
+- Improved understanding of Spring Boot validation.
+- Learned to investigate duplicate record issues.
+- Strengthened frontend and backend integration knowledge.
+- Improved database relationship debugging skills.
+
+---
+
+## 🔜 Day 4 – Upcoming Goals
+
+- Complete patient registration validation.
+- Verify one-user-to-one-patient enforcement.
+- Review patient API exception handling.
+- Test patient registration with multiple users.
+- Improve application data consistency.
+
+---
+
+## 🎉 Day 3 Progress
+
+Focused on improving patient registration reliability, investigating duplicate patient records, validating database relationships, and reviewing API error handling in MedCore HMS.
+
+**Developed by:** Subham Behera  
+**Project:** MedCore HMS – Hospital Management System  
+**Development Focus:** Java Full Stack Development
+
+#Java #SpringBoot #ReactJS #MySQL #Hibernate #RESTAPI #SQL #FullStackDevelopment #HospitalManagementSystem #Week2
