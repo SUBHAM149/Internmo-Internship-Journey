@@ -1,0 +1,120 @@
+# 📅 DAY 4 – ONE-TO-ONE PATIENT MAPPING, DATABASE CONSTRAINTS & REGISTRATION WORKFLOW
+
+## 🏥 Project: MedCore HMS – Hospital Management System
+
+**Week:** 2  
+**Day:** 4 (Overall Project Day 11)  
+**Status:** Development Progress Report
+
+---
+
+## 🎯 Day 4 Objectives
+
+The main objective of Day 4 was to investigate and improve patient registration logic, enforce one-user-to-one-patient mapping, validate MySQL constraints, and improve registration workflow reliability.
+
+## ✅ Work Completed
+
+### 1. Patient Registration Logic
+- Reviewed the existing patient registration implementation.
+- Investigated patient registration for existing users.
+- Reviewed user ID and patient ID mapping.
+- Checked patient registration validation.
+- Improved understanding of registration business rules.
+
+### 2. One-User-to-One-Patient Relationship
+- Investigated one-user-to-one-patient mapping.
+- Reviewed the `user_id` column in the patients table.
+- Checked existing patient records.
+- Verified patient-user relationship requirements.
+- Investigated duplicate patient association scenarios.
+
+### 3. MySQL Database Constraints
+- Inspected patient table indexes.
+- Reviewed foreign key constraints.
+- Investigated unique constraints on `user_id`.
+- Executed SQL queries to verify database records.
+- Reviewed database-level duplicate prevention.
+
+### 4. Backend Integration
+- Reviewed Patient Controller.
+- Reviewed Patient Service business logic.
+- Checked Patient Repository queries.
+- Investigated backend validation requirements.
+- Reviewed API response handling.
+
+### 5. Frontend Registration Workflow
+- Reviewed Patient Registration component.
+- Checked form submission functionality.
+- Reviewed existing user validation.
+- Improved registration workflow handling.
+- Reviewed Cancel and Back navigation functionality.
+
+### 6. Testing & Debugging
+- Tested existing patient record scenarios.
+- Investigated registration conflicts.
+- Checked patient database records.
+- Reviewed API error responses.
+- Verified patient data consistency.
+
+---
+
+## 🛠️ Technologies & Tools Used
+
+- Java 21
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- React.js
+- JavaScript
+- REST APIs
+- SQL
+- Postman
+- Git & GitHub
+
+---
+
+## 📊 Day 4 Progress Summary
+
+| Task | Status |
+|---|---|
+| Patient Registration Logic Review | ✅ |
+| User-Patient Mapping Investigation | ✅ |
+| Database Index Inspection | ✅ |
+| Foreign Key Verification | ✅ |
+| Duplicate Prevention Review | ✅ |
+| Frontend Registration Workflow | ✅ |
+| API Debugging | ✅ |
+
+---
+
+## 🎓 Learning Outcomes
+
+- Improved understanding of one-to-one entity relationships.
+- Practiced MySQL index and constraint inspection.
+- Improved Spring Data JPA relationship knowledge.
+- Learned to debug registration conflicts.
+- Strengthened backend business logic understanding.
+- Improved React and Spring Boot integration skills.
+
+---
+
+## 🔜 Day 5 – Upcoming Goals
+
+- Finalize patient registration validation.
+- Test registration with multiple users.
+- Verify duplicate prevention.
+- Review patient data update functionality.
+- Perform end-to-end patient management testing.
+
+---
+
+## 🎉 Day 4 Progress
+
+Focused on patient registration workflow improvements, one-user-to-one-patient relationship investigation, MySQL constraint verification, and backend/frontend debugging.
+
+**Developed by:** Subham Behera  
+**Project:** MedCore HMS – Hospital Management System  
+**Development Focus:** Java Full Stack Development
+
+#Java #SpringBoot #ReactJS #MySQL #Hibernate #SpringDataJPA #RESTAPI #DatabaseManagement #FullStackDevelopment #HospitalManagementSystem #Week2
