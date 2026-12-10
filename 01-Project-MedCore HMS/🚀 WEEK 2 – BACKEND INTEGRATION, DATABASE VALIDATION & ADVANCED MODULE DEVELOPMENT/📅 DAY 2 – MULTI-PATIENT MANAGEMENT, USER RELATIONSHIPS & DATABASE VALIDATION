@@ -1,0 +1,120 @@
+# 📅 DAY 2 – MULTI-PATIENT MANAGEMENT, USER RELATIONSHIPS & DATABASE VALIDATION
+
+## 🏥 Project: MedCore HMS – Hospital Management System
+
+**Week:** 2  
+**Day:** 2 (Overall Project Day 9)  
+**Status:** Development Progress Report
+
+---
+
+## 🎯 Day 2 Objectives
+
+The main objective of Day 2 was to improve patient management, understand user-to-patient relationships, validate database constraints, and review patient registration functionality.
+
+## ✅ Work Completed
+
+### 1. Patient Management Enhancement
+- Reviewed Patient Registration functionality.
+- Improved patient registration workflow.
+- Reviewed patient listing and patient details.
+- Checked patient update functionality.
+- Reviewed patient-user mapping.
+
+### 2. User & Patient Relationship
+- Investigated the relationship between users and patients.
+- Reviewed the `user_id` mapping in the patients table.
+- Verified patient records associated with a user.
+- Analyzed the one-user-to-one-patient relationship.
+- Reviewed database constraints to prevent duplicate patient mapping.
+
+### 3. MySQL Database Validation
+- Executed SQL queries to inspect patient records.
+- Verified patient IDs and user IDs.
+- Checked foreign key constraints.
+- Inspected patient table indexes.
+- Reviewed database relationship consistency.
+
+### 4. Patient Registration Validation
+- Tested patient registration scenarios.
+- Checked existing patient record handling.
+- Reviewed duplicate registration scenarios.
+- Investigated patient registration validation.
+- Reviewed database-level data integrity.
+
+### 5. Frontend Integration
+- Reviewed React Patient Registration component.
+- Checked patient registration API integration.
+- Reviewed form data handling.
+- Improved registration workflow validation.
+- Reviewed navigation and cancellation functionality.
+
+### 6. Backend Integration
+- Reviewed patient controller and service layers.
+- Checked patient repository queries.
+- Reviewed user and patient entity relationships.
+- Investigated backend validation requirements.
+- Checked API response handling.
+
+---
+
+## 🛠️ Technologies & Tools Used
+
+- Java 21
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- React.js
+- JavaScript
+- REST APIs
+- SQL Queries
+- Postman
+- Git & GitHub
+
+---
+
+## 📊 Day 2 Progress Summary
+
+| Task | Status |
+|---|---|
+| Patient Management Review | ✅ |
+| User-Patient Relationship Analysis | ✅ |
+| MySQL Database Inspection | ✅ |
+| Foreign Key Investigation | ✅ |
+| Patient Registration Workflow Review | ✅ |
+| Frontend Integration Review | ✅ |
+| Backend Integration Review | ✅ |
+
+---
+
+## 🎓 Learning Outcomes
+
+- Improved understanding of one-to-one database relationships.
+- Practiced SQL queries for database validation.
+- Understood foreign key constraints.
+- Improved knowledge of Spring Data JPA relationships.
+- Gained experience debugging patient registration workflows.
+- Improved frontend and backend integration knowledge.
+
+---
+
+## 🔜 Day 3 – Upcoming Goals
+
+- Complete patient registration relationship validation.
+- Verify patient registration API responses.
+- Test duplicate patient registration scenarios.
+- Improve backend validation and exception handling.
+- Verify patient data consistency across the application.
+
+---
+
+## 🎉 Day 2 Progress
+
+Continued improving MedCore HMS patient management by investigating user-patient relationships, reviewing MySQL constraints, and validating patient registration workflows.
+
+**Developed by:** Subham Behera  
+**Project:** MedCore HMS – Hospital Management System  
+**Development Focus:** Java Full Stack Development
+
+#Java #SpringBoot #ReactJS #MySQL #Hibernate #SpringDataJPA #SQL #FullStackDevelopment #HospitalManagementSystem #Week2
